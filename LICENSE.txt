@@ -1,0 +1,7 @@
+CrushOS
+
+Copyright (C) 2026
+
+Licensed under the GNU General Public License v3.0.
+
+Third-party software included in CrushOS remains under its respective licenses.

@@ -1,0 +1,13 @@
+delay=1
+region=3
+action=2
+show_mouse=0
+screenshot_dir=file:///home/builder/Pictures
+timestamp=true
+app=nomacs
+last_user=
+custom_action_command=/usr/libexec/xfce4/screenshooter/scripts/imgur-upload.sh %f %imgur_client_id
+last_extension=png
+show_in_folder=false
+show_border=1
+
